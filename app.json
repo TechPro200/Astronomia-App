@@ -4,26 +4,79 @@
     "slug": "Astronomia-App",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/Astronomia-App.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/Astronomia-App.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#232032"
     },
     "ios": {
       "supportsTablet": true
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "foregroundImage": "./assets/Astronomia-App.png",
+        "backgroundColor": "#232032"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS"
+      ],
+      "package": "com.estudiante200.AstronomiaApp",
+      "web": {
+        "favicon": "./assets/favicon.png"
+      },
+      "plugins": [
+        [
+          "expo-sqlite"
+        ],
+        [
+          "expo-location",
+          {
+            "locationAlwaysAndWhenInUsePermission": "Permite que $(Astronomia-App) use tu localizacion"
+          }
+        ],
+        [
+          "expo-image-picker",
+          {
+            "photosPermission": "Permite que $(Astronomia-App) use tu camara",
+            "colors": {
+              "cropToolbarColor": "#000000"
+            },
+            "dark": {
+              "colors": {
+                "cropToolbarColor": "#000000"
+              }
+            }
+          }
+        ],
+        [
+          "expo-av",
+          {
+            "microphonePermission": "Permitir acceso al micrófono para grabar audio"
+          }
+        ]
+      ],
+      "extra": {
+        "eas": {
+          "projectId": "ca14add9-0f9a-4057-858d-a52717d16b79"
+        }
+      }
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
+    "extra": {
+      "eas": {
+        "projectId": "ca14add9-0f9a-4057-858d-a52717d16b79"
+      }
+    }
+  },
+  "extra": {
+    "eas": {
+      "projectId": "ca14add9-0f9a-4057-858d-a52717d16b79"
     }
   }
 }
